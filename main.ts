@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Cicak — Indonesian for gecko, because on his first night home he stuck himself flat to the wall above my bed and watched me like a tiny landlord.";
+  "Cicak — Indonesian for gecko, because he spent his first night flat on the wall above my bed, watching me like a tiny landlord.";
 
 function validate(text: string): void {
   if (!text.trim()) throw new Error("empty entry");
